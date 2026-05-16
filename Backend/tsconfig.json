@@ -1,0 +1,25 @@
+{
+  
+
+  "extends": [
+    "@tsconfig/node24/tsconfig.json",
+    "@tsconfig/strictest/tsconfig.json"
+  ],
+
+  "compilerOptions": {
+    // File Layout
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "allowImportingTsExtensions": true,
+    "rewriteRelativeImportExtensions": true,
+    "module": "nodenext",
+    "target": "esnext",
+    "types": ["node"],
+
+ 
+  },
+
+  "include": ["src"]
+
+
+}

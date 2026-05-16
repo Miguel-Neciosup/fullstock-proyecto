@@ -1,0 +1,19 @@
+info:
+  name: get-products
+  type: http
+
+http:
+  method: GET
+  url: http://localhost:3001/api/products/:slug
+  params:
+    - name: slug
+      value: ""
+      type: path
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+​
